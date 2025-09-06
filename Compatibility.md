@@ -8,15 +8,16 @@ if mermod_tail then
 end
 ```
 
-Avatar scripts can also access information about the player's current tail. For example, the following code spawns particles above the player's head which are the color of the player's tail:
+Avatar scripts can also access information about the player's current tail. For example, the following code spawns dust particles above the player's head which are the same color as the player's tail:
 
 ```lua
 function events.tick()
     if mermod_tail then
         local tailStyle = mermod_tail:getTailStyle()
         if tailStyle then
-            local particleId = string.format("dust %.2f %.2f %.2f 1", tailStyle.tailColorR, tailStyle.tailColorG, tailStyle.tailColorB)
-            particles:newParticle(particleId, player:getPos():add(0, 2, 0))
+            local particleID = string.format("dust %.2f %.2f %.2f 1", tailStyle.tailColorR, tailStyle.tailColorG, tailStyle.tailColorB)
+            local pos = player:getPos():add(0, 2, 0)
+            particles:newParticle(particleID, pos)
         end
     end
 end
