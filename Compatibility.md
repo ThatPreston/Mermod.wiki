@@ -22,7 +22,7 @@ function events.tick()
     end
 end
 ```
-
+### Tail Style Table Values
 |Key|Value|Description|
 |---|---|---|
 |texture|`mermod:textures/tail/tail.png`|The namespace and path of the current tail texture|
