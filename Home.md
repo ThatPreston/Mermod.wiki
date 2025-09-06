@@ -3,3 +3,4 @@ If you have a question that the wiki doesn't answer, please feel free to join th
 
 ## Table of Contents
 [Crafting Recipes](https://github.com/ThatPreston/Mermod/wiki/Crafting-Recipes)
+[Compatibility](https://github.com/ThatPreston/Mermod/wiki/Compatibility)
