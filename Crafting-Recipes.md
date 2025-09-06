@@ -26,7 +26,7 @@ The Glowing Pearl causes a merperson's tail to shimmer in the same fashion as en
 ### Tail Moisturizer
 <img width="528" height="258" alt="tail_moisturizer" src="https://github.com/user-attachments/assets/111978cf-a8cc-4943-88b8-46cb5647e89f" />
 
-The Tail Moisturizer keeps a merperson's tail hydrated, allowing them to visit dry land without their legs reappearing.
+The Tail Moisturizer keeps a merperson's tail hydrated with a magical bubble, allowing them to visit dry land without their legs reappearing.
 
 ### Moon Rock
 <img width="528" height="258" alt="moon_rock" src="https://github.com/user-attachments/assets/a07bc560-7590-42a0-8951-7a46b82a7a50" />
