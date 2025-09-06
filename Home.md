@@ -1,4 +1,4 @@
-## Welcome to Mermod's wiki!
+## Welcome to Mermod's Wiki!
 If you have a question that the wiki doesn't answer, please feel free to join the [Discord](https://discord.gg/7saCRanKdb) server!
 
 ## Table of Contents
