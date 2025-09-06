@@ -1,25 +1,27 @@
 ### Sea Crystal
 <img width="528" height="258" alt="sea_crystal" src="https://github.com/user-attachments/assets/29ae5568-bff3-48a8-8d3b-ee63fdd4402b" />
 
-Sea crystals are magical crystals obtained by cutting open a heart of the sea with a diamond. They are used to craft the Sea Necklace as well as various optional modifiers which affect the appearance of a merperson's tail.
+Sea crystals are magical crystals obtained by cutting open a heart of the sea with a diamond. They are used to craft the Sea Necklace as well as various optional modifiers which affect the appearance and behavior of a merperson's tail.
 
 ### Sea Necklace
 <img width="528" height="258" alt="sea_necklace" src="https://github.com/user-attachments/assets/4b9a33f3-5199-4bd2-897c-4baa195a2c20" />
 
-The Sea Necklace is a magical accessory used to harness the power of a sea crystal. It grants its wearer extraordinary powers, causing them to transform into a merperson upon contact with water as well as gain increased swimming speed and underwater vision.
+The Sea Necklace is a magical accessory used to harness the power of a sea crystal. It grants its wearer extraordinary powers, causing them to transform into a merperson upon contact with water. This in turn allows them to swim faster and see more clearly underwater.
 
 ### Mermaid Bra
 <img width="528" height="258" alt="mermaid_bra" src="https://github.com/user-attachments/assets/2d5196b9-ba2c-49d7-929f-bd866018fa98" />
 
+The Mermaid Bra replaces a transformed merperson's chestplate with a scaly bra.
+
 ### Tail Gradient
 <img width="528" height="258" alt="tail_gradient" src="https://github.com/user-attachments/assets/413bfc0d-9019-461e-b872-b6ca8de3793e" />
 
-When applied to a Sea Necklace, the Tail Gradient allows the tail to fade to a secondary color toward the lower fins.
+The Tail Gradient allows a merperson's tail to fade to a secondary color toward the caudal fin.
 
 ### Glowing Pearl
 <img width="528" height="258" alt="glowing_pearl" src="https://github.com/user-attachments/assets/da5e998e-6e81-4b20-83e3-f5d06525abd8" />
 
-When applied to a Sea Necklace, the Glowing Pearl makes the tail appear shiny like an enchanted item.
+The Glowing Pearl causes a merperson's tail to shimmer in the same fashion as enchanted items.
 
 ### Tail Moisturizer
 <img width="528" height="258" alt="tail_moisturizer" src="https://github.com/user-attachments/assets/111978cf-a8cc-4943-88b8-46cb5647e89f" />
